@@ -1,4 +1,7 @@
 # calculator
+
+> 2023年、JavaScript を学び始めたころに作った学習用の作品です。今は更新していません。
+
 JavaScript学習のアウトプットとして作成した電卓です。
 
 ![readme_img](https://github.com/yamabukiruri/calculator/assets/112258108/2817e170-0fc0-4921-8056-d8c2920e6532)
